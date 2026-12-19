@@ -1,0 +1,15 @@
+{
+  "name": "rp-copywriting",
+  "owner": {
+    "name": "Rob Palmer",
+    "url": "https://robpalmer.com"
+  },
+  "description": "Rob Palmer's direct-response copywriting skills, packaged as a plugin.",
+  "plugins": [
+    {
+      "name": "copywriting-skills",
+      "source": "./",
+      "description": "Direct-response copywriting skills: copy review, sales copy, Meta ads, static ads, landing pages, angles, funnel teardowns and compliance checks."
+    }
+  ]
+}
