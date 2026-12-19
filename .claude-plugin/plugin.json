@@ -1,0 +1,20 @@
+{
+  "name": "copywriting-skills",
+  "description": "Direct-response copywriting skills: copy review, sales copy, Meta ads, static ads, landing pages, angles, funnel teardowns and compliance checks.",
+  "author": {
+    "name": "Rob Palmer",
+    "url": "https://robpalmer.com"
+  },
+  "homepage": "https://github.com/robpalmer99/claude-code-copywriting-skills",
+  "license": "CC-BY-4.0",
+  "skills": [
+    "./ad-copy",
+    "./angle-finder",
+    "./compliance-checker",
+    "./copychief",
+    "./direct-response-copy",
+    "./funnel-teardown",
+    "./landing-page-copy",
+    "./static-ad"
+  ]
+}
